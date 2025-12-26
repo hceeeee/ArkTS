@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "事记通 - 一站式笔记与任务管理应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "事记通主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "事记通"
+    },
+    {
+      "name": "read_media_reason",
+      "value": "用于选择和上传头像图片"
+    },
+    {
+      "name": "write_media_reason",
+      "value": "用于保存图片到相册"
+    },
+    {
+      "name": "internet_reason",
+      "value": "用于与服务器同步数据"
+    }
+  ]
+}
